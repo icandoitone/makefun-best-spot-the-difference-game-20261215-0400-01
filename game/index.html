@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lantern Row — Spot the Difference</title>
+<meta name="description" content="Two near-identical paintings hang side by side in a lantern-lit night market. Find every difference before the lanterns burn down: 3 scenes, 5-7-9 differences, hints, combos and a countdown with teeth.">
+<style>
+  html, body {
+    margin: 0; height: 100%; overflow: hidden; background: #170f2e;
+    display: grid; place-items: center;
+    font-family: "Segoe UI", system-ui, sans-serif;
+  }
+  #game { display: block; touch-action: none; cursor: crosshair; }
+  /* Read aloud, never shown: the status line screen readers announce. */
+  #status {
+    position: absolute; width: 1px; height: 1px; overflow: hidden;
+    clip-path: inset(50%); white-space: nowrap;
+  }
+</style>
+</head>
+<body>
+<canvas id="game" aria-label="Lantern Row, a spot-the-difference game. Two pictures sit side by side; click a difference on either picture, or move the crosshair with the arrow keys and press Enter. H for a hint, P to pause."></canvas>
+<p id="status" role="status" aria-live="polite"></p>
+<script type="module" src="./src/main.js"></script>
+</body>
+</html>
